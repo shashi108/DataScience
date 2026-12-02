@@ -5,7 +5,7 @@ import textwrap
 from PIL import Image
 
 import os
-os.environ['GEMINI_API_KEY'] = 'AQ.Ab8RN6Keo3Ob5Y4Q7lKk4woNpcdg-yUNP8rR4RK5mwLwXu6wTw'
+os.environ['GEMINI_API_KEY'] = 'XXXXXXXXXXXXXXX'
 import google.generativeai as genai
 genai.configure(api_key=os.environ['GEMINI_API_KEY'])
 #%%%%%%%%%%%%%%%%
